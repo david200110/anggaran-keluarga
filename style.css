@@ -1,0 +1,66 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f2f5f3; color: #1d2b26; line-height: 1.5; }
+a { color: #0e7a5f; }
+.topbar { background: #0e7a5f; color: #fff; padding: 12px 20px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.brand { color: #fff; font-weight: 800; font-size: 20px; text-decoration: none; }
+.topbar nav { display: flex; gap: 4px; flex-wrap: wrap; }
+.topbar nav a { color: #d7efe7; text-decoration: none; padding: 6px 12px; border-radius: 8px; }
+.topbar nav a:hover { background: #0b6a52; color: #fff; }
+.topbar nav a.active { background: #fff; color: #0e7a5f; font-weight: 700; }
+.month { margin-left: auto; background: #0b6a52; padding: 6px 12px; border-radius: 999px; font-size: 14px; }
+main { max-width: 1020px; margin: 0 auto; padding: 20px; }
+footer { text-align: center; color: #6b7a74; font-size: 13px; padding: 18px; }
+h1 { font-size: 26px; margin: 4px 0 4px; }
+h2 { font-size: 19px; margin: 0 0 10px; }
+.lede { color: #4c5b55; margin: 0 0 18px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 18px; }
+.card { background: #fff; border: 1px solid #dfe7e2; border-radius: 12px; padding: 16px; }
+.card .label { font-size: 13px; color: #6b7a74; text-transform: uppercase; letter-spacing: .04em; }
+.card .value { font-size: 26px; font-weight: 800; margin-top: 4px; }
+.card .sub { font-size: 13px; color: #6b7a74; margin-top: 4px; }
+.card.income .value { color: #0e7a5f; }
+.card.expense .value { color: #c0392b; }
+.card.balance .value { color: #14532d; }
+.grid2 { display: grid; grid-template-columns: 1.2fr 1fr; gap: 14px; margin-bottom: 18px; }
+.panel { background: #fff; border: 1px solid #dfe7e2; border-radius: 12px; padding: 16px; margin-bottom: 18px; }
+.bar-row { margin-bottom: 12px; }
+.bar-row .bar-head { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 4px; }
+.bar { height: 12px; background: #e6edea; border-radius: 999px; overflow: hidden; }
+.bar > span { display: block; height: 100%; background: #0e7a5f; border-radius: 999px; }
+.bar.warn > span { background: #d97706; }
+.bar.over > span { background: #c0392b; }
+.alert { background: #fef3c7; border: 1px solid #f59e0b; border-radius: 10px; padding: 10px 14px; margin-bottom: 14px; font-size: 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #e6edea; }
+th { color: #6b7a74; font-size: 12px; text-transform: uppercase; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pos { color: #0e7a5f; font-weight: 700; }
+.neg { color: #c0392b; font-weight: 700; }
+form { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+form label { display: flex; flex-direction: column; font-size: 13px; color: #4c5b55; gap: 4px; }
+input, select { padding: 9px 10px; border: 1px solid #cbd5d1; border-radius: 8px; font-size: 14px; background: #fff; min-width: 0; }
+button { padding: 10px 16px; border: 0; border-radius: 8px; background: #0e7a5f; color: #fff; font-weight: 700; font-size: 14px; cursor: pointer; }
+button:hover { background: #0b6a52; }
+button.ghost { background: #e6edea; color: #1d2b26; }
+button.danger { background: #fdecea; color: #c0392b; }
+button.small { padding: 5px 10px; font-size: 13px; }
+.goal-bar { height: 14px; background: #e6edea; border-radius: 999px; overflow: hidden; margin: 8px 0; }
+.goal-bar > span { display: block; height: 100%; background: #0e7a5f; }
+.goal { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.goal b { font-size: 17px; }
+.muted { color: #6b7a74; font-size: 13px; }
+.toolbar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; align-items: center; }
+.toolbar select, .toolbar input { flex: 1; min-width: 140px; }
+html, body { overflow-x: hidden; }
+@media (max-width: 640px) {
+  .topbar { gap: 10px; padding: 12px 14px; flex-direction: column; align-items: stretch; }
+  .topbar nav { max-width: 100%; }
+  .topbar nav a { font-size: 14px; padding: 6px 8px; }
+  .cards { grid-template-columns: 1fr; }
+  .grid2 { grid-template-columns: 1fr; }
+  .month { margin-left: 0; }
+  h1 { font-size: 22px; }
+  .card .value { font-size: 22px; }
+  main { padding: 14px; }
+  table { font-size: 13px; }
+}
